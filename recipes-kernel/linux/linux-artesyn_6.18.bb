@@ -6,11 +6,11 @@ DESCRIPTION = "Artesyn Linux kernel"
 LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
-LINUX_VERSION ?= "6.18"
-LINUX_VERSION_EXTENSION ?= "-artesyn"
+LINUX_VERSION = "6.18"
+LINUX_VERSION_EXTENSION = "-artesyn"
 
-SRCREV ?= "6f86f551c7e06753c3e9ab9590e11e341d8cdd55"
-KBRANCH ?= "artesyn-${LINUX_VERSION}"
+SRCREV = "6f86f551c7e06753c3e9ab9590e11e341d8cdd55"
+KBRANCH = "artesyn-${LINUX_VERSION}"
 SRC_URI = "git://github.com/voltumna-linux/linux-artesyn.git;protocol=https;branch=${KBRANCH}"
 
 PV = "${LINUX_VERSION}.57+git${SRCPV}"
