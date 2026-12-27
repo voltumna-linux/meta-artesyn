@@ -9,4 +9,6 @@ SRC_URI:append = " \
     file://0006-recog-don-t-gcc_unreachable-in-apply_to_rvalue_1-s-a.patch \
     file://0007-libgcc-restore-SPE-save-restore-helpers-for-powerpcs.patch \
     file://0008-powerpcspe-make-Linux-start-end-file-specs-default-P.patch \
+    file://0009-lra-re-recognize-insn-when-a-pattern-level-memory-su.patch \
+    file://0010-powerpcspe-return-double-in-r3-r4-as-the-e500v2-ABI-.patch \
     "
