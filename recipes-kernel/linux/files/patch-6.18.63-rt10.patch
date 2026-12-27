@@ -984,23 +984,10 @@ index eefb67d9883c2..20ac8a5ac27d7 100644
  #endif
  	NULL
  };
-diff --git a/kernel/printk/printk.c b/kernel/printk/printk.c
-index dffdbbfa4a005..d555d05ffa8d4 100644
---- a/kernel/printk/printk.c
-+++ b/kernel/printk/printk.c
-@@ -3819,7 +3819,7 @@ static int __init printk_set_kthreads_ready(void)
- 
- 	return 0;
- }
--early_initcall(printk_set_kthreads_ready);
-+subsys_initcall(printk_set_kthreads_ready);
- #endif /* CONFIG_PRINTK */
- 
- static int __read_mostly keep_bootcon;
 diff --git a/localversion-rt b/localversion-rt
 new file mode 100644
-index 0000000000000..22746d6390a42
+index 0000000000000..d79dde624aaac
 --- /dev/null
 +++ b/localversion-rt
 @@ -0,0 +1 @@
-+-rt9
++-rt10

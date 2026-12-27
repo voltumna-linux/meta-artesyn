@@ -9,13 +9,13 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 LINUX_VERSION = "6.18"
 LINUX_VERSION_EXTENSION = "-artesyn"
 
-SRCREV = "6f86f551c7e06753c3e9ab9590e11e341d8cdd55"
+SRCREV = "43c7a1b76f275700993b065769f9fcebf2890db8"
 KBRANCH = "artesyn-${LINUX_VERSION}"
 SRC_URI = "git://github.com/voltumna-linux/linux-artesyn.git;protocol=https;branch=${KBRANCH}"
 
-PV = "${LINUX_VERSION}.57+git${SRCPV}"
+PV = "${LINUX_VERSION}.63+git${SRCPV}"
 
-# Upstream releases are tagged as v<kernel version>-artesyn (e.g. v6.18.57-artesyn)
+# Upstream releases are tagged as v<kernel version>-artesyn (e.g. v6.18.63-artesyn)
 # on the commit of the artesyn-${LINUX_VERSION} branch that has to be built: the
 # following allows devtool (latest-version, check-upgrade-status and upgrade) to
 # find the latest version of the ${LINUX_VERSION} series and the commit to use

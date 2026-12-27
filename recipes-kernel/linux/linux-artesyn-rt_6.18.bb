@@ -7,5 +7,5 @@ require recipes-kernel/linux/linux-artesyn_6.18.bb
 # to be refreshed by hand, as devtool cannot update files shipped in files/.
 SRC_URI:append = " \
 	file://preempt_rt.cfg \
-        file://patch-6.18.57-rt9.patch \
+        file://patch-6.18.63-rt10.patch \
 	"
